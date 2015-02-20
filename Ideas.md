@@ -19,4 +19,8 @@ http://www.reddit.com/r/getting_over_it/comments/2wf930/what_would_you_want_in_a
 
 - Some people want sleep tracking - I'm definitely not going to prioritise this, and probably won't ever do it.
 
+- "Maybe a notification to make sure you eat food, drink enough water, get to bed on time, etc, as those are important for general health." - probably worthwhile as long as you can turn it off.
+
+- Allow journal/notes on the input - need to think of a good way to view these. Maybe a tab from the graph page where all of the info is in list format.
+
 - Some people want to integrate with weather/seasons - this is difficult. I can see the benefit, but I don't think it should be a priority. It's not that relevant to everyone and potentially confuses things. Checking in should be easy and to the point.
